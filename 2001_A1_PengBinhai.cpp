@@ -7,7 +7,7 @@ using namespace std;
 
 int main()
 {
-    // 0) UnorderedArray: expand demo 
+    // 0) UnorderedArray: expand demo //
     cout << "=== Testing UnorderedArray (expand) ===" << endl;
     UnorderedArray<int> uarr(3);
 
